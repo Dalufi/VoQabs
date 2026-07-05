@@ -49,6 +49,6 @@ Many thanks to our wonderful team! This project would not be possible without th
 - @Dalufi
     - Programme and Project leader, responsible for the team management and scripts.
 
-### former team members:
+### Former team members:
 - @WildHannes (resigned)
     - The one and only bug tester.
